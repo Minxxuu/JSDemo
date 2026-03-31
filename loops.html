@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /* WHAT I DID */
+        function isEven(num)
+        {
+            return num%2 == 0;
+        }
+        function multiply(num)
+        {
+            return num * 3;
+        }
+
+        let array = [1,2,3,4,5]
+
+        filtered = array.filter(isEven)
+        multiplyArray = filtered.map(multiply)
+        filteredArray = filtered.reduce((total, currentItems) => {return total * currentItems} ,1)
+
+        console.log(array)
+        console.log(filtered)
+        console.log(multiplyArray)
+        console.log(filteredArray)
+
+        /* WHAT THE COURSE SAYS */
+        const piss = [1,2,3,4,5]
+
+        function sumOfTripledEvens(piss)
+        {
+                return piss
+                .filter((piss) => piss % 2 == 0)
+                .map((piss) => piss * 3)
+                .reduce((acc, curr) => acc + curr);
+
+        
+        }
+        console.log(sumOfTripledEvens(piss))
+    </script>
+</body>
+</html>
